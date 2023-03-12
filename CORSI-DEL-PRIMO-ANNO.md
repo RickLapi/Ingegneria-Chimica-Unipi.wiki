@@ -3,6 +3,7 @@
 Libri di Testo: Chimica Generale (Peter Atkins)
 ***
 Advice: Le slide fornite dai professori non sono sufficienti per la preparazione dell'esame, si consiglia di consultare il libro o le dispense allegate nel github.
+***
 **ALGEBRA LINEARE** 
 ***
 Libri di Testo: Dispense del Caboara
